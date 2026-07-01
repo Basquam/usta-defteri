@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Usta Defteri">
+  <rect width="512" height="512" rx="96" fill="#174c40"/>
+  <rect x="112" y="96" width="288" height="320" rx="28" fill="#f4f5f2"/>
+  <path d="M160 168h192M160 232h192M160 296h124" stroke="#174c40" stroke-width="28" stroke-linecap="round"/>
+  <path d="M340 332l34 34 58-70" fill="none" stroke="#256f5b" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
