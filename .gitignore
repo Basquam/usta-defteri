@@ -1,22 +1,18 @@
-# dependencies
-node_modules
-
-# next
+﻿node_modules
 .next
 out
-
-# production
+dist
 build
 
-# misc
-.DS_Store
-*.pem
+.env
+.env.local
+.env.*.local
 
-# debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# env
-.env*
+.DS_Store
+Thumbs.db
+.vscode
